@@ -15,7 +15,7 @@ import com.gda.calculo.dto.FuncionFacturacionDto;
 /**
  * 
  */
-public class FuncionFacturacionMapper implements RowMapper<FuncionFacturacionDto> {
+public class FuncionFacturacionCalcMapper implements RowMapper<FuncionFacturacionDto> {
 
 	@Override
 	public FuncionFacturacionDto mapRow(ResultSet rs, int rowNum) throws SQLException {

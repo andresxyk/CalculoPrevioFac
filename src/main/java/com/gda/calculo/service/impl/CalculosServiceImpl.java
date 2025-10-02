@@ -20,7 +20,7 @@ import com.gda.calculo.dto.FuncionFacturacionDto;
 import com.gda.calculo.dto.mapper.CalculoMapper;
 import com.gda.calculo.dto.mapper.ClasificacionMapper;
 import com.gda.calculo.dto.mapper.DatosAdicionalesMapper;
-import com.gda.calculo.dto.mapper.FuncionFacturacionMapper;
+import com.gda.calculo.dto.mapper.FuncionFacturacionCalcMapper;
 import com.gda.calculo.service.CalculosService;
 
 import jakarta.annotation.PostConstruct;
@@ -126,7 +126,7 @@ public class CalculosServiceImpl extends JdbcDaoSupport implements CalculosServi
 				+ "			ORDER BY 1 ,6)" + " x " + opc;
 
 		if (ntipoprevio.equals("1")) {
-			list = this.getJdbcTemplate().query(strsql, new FuncionFacturacionMapper());
+			list = this.getJdbcTemplate().query(strsql, new FuncionFacturacionCalcMapper());
 		} else if (ntipoprevio.equals("2")) {
 		} else if (ntipoprevio.equals("3")) {
 			list = this.getJdbcTemplate().query(strsql, new CalculoMapper());
